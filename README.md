@@ -13,7 +13,9 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2348b8?style=for-the-badge&labelColor=081230" alt="MIT licence"></a>
 </p>
 
-<p align="center">Lies Dina Liastuti <a href="https://orcid.org/0000-0002-0489-3665"><img src="https://img.shields.io/badge/ORCID-0000--0002--0489--3665-2348b8?labelColor=081230" alt="ORCID 0000-0002-0489-3665"></a> &nbsp; Muhammad Allam Rafi <a href="https://orcid.org/0009-0000-3771-4486"><img src="https://img.shields.io/badge/ORCID-0009--0000--3771--4486-2348b8?labelColor=081230" alt="ORCID 0009-0000-3771-4486"></a> &nbsp; Averina Geffanie Suwana <a href="https://orcid.org/0000-0002-8514-7196"><img src="https://img.shields.io/badge/ORCID-0000--0002--8514--7196-2348b8?labelColor=081230" alt="ORCID 0000-0002-8514-7196"></a></p>
+<p align="center">Lies Dina Liastuti <a href="https://orcid.org/0000-0002-0489-3665"><img src="https://img.shields.io/badge/ORCID-0000--0002--0489--3665-2348b8?labelColor=081230" alt="ORCID 0000-0002-0489-3665"></a><br>
+Muhammad Allam Rafi <a href="https://orcid.org/0009-0000-3771-4486"><img src="https://img.shields.io/badge/ORCID-0009--0000--3771--4486-2348b8?labelColor=081230" alt="ORCID 0009-0000-3771-4486"></a><br>
+Averina Geffanie Suwana <a href="https://orcid.org/0000-0002-8514-7196"><img src="https://img.shields.io/badge/ORCID-0000--0002--8514--7196-2348b8?labelColor=081230" alt="ORCID 0000-0002-8514-7196"></a></p>
 
 <p align="center"><a href="#try-it">How to use it</a> &nbsp;·&nbsp; <a href="https://colab.research.google.com/github/sharing-123/countedtwice/blob/main/countedtwice.ipynb">Notebook</a> &nbsp;·&nbsp; <a href="#what-we-found-in-203-datasets">Findings</a> &nbsp;·&nbsp; <a href="#why-a-small-gain-is-a-large-problem">Why it matters</a> &nbsp;·&nbsp; <a href="#how-a-pair-is-judged">Method</a> &nbsp;·&nbsp; <a href="#what-it-cannot-see">Limits</a> &nbsp;·&nbsp; <a href="study">The study</a></p>
 
