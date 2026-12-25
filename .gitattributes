@@ -1,0 +1,5 @@
+* text=auto eol=lf
+study/original/* -text
+study/scripts/* -text
+*.gz binary
+*.webp binary

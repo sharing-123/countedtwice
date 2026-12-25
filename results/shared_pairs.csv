@@ -1,0 +1,7 @@
+pair,condition,shared,smaller_dataset,evidence,disclosed_in_geo,flagged_by_doppelgangr_method
+GSE59867/GSE62646,myocardial infarction,95,98,"raw files identical in 6 of 6 checked, CEL prefix identical in 95 of 95",no,95
+GSE113439/GSE53408,pulmonary hypertension,22,23,"raw files identical, 22 of 22",no,0
+GSE63881/GSE73463,Kawasaki disease,233,233,"profiles and sample names, no raw files",no,159
+GSE17800/GSE19303,dilated cardiomyopathy,48,48,same sample accessions,"yes, shared sample accessions",48
+GSE71226/GSE97320,coronary disease,3,6,"raw files identical, 3 of 3","yes, sample records",0
+GSE20060/GSE30169,aortic endothelial cells,385,385,sample names and profiles,"yes, series and sample records",124

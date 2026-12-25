@@ -1,0 +1,16 @@
+{
+ "datasets": 203,
+ "samples": 12223,
+ "dataset_pairs": 1812,
+ "external_pairs": 1716,
+ "confirmed_undisclosed": 1,
+ "confirmed_ci": [
+  1.4753858517571171e-05,
+  0.0032425566840868655
+ ],
+ "with_probable": 3,
+ "with_probable_ci": [
+  0.00036067675032488267,
+  0.005100554189469939
+ ]
+}

@@ -1,0 +1,9 @@
+pair,condition,model,role,auc_seen,auc_unseen,difference,ci_low,ci_high,random_seen,random_unseen
+GSE59867/GSE62646,myocardial infarction,logistic,primary,0.97,0.939,0.031,0.013,0.056,1.0,0.49493
+GSE59867/GSE62646,myocardial infarction,svm,primary,0.95,0.877,0.073,0.042,0.109,1.0,0.49005
+GSE113439/GSE53408,pulmonary hypertension,logistic,exploratory,1.0,0.99917,0.00083,0.0,0.0033,1.0,0.50789
+GSE113439/GSE53408,pulmonary hypertension,svm,exploratory,1.0,0.99756,0.00244,0.0,0.00896,0.99631,0.52317
+GSE17800/GSE19303,dilated cardiomyopathy,logistic,exploratory,0.9995,0.84252,0.15698,0.0831,0.23763,1.0,0.49632
+GSE17800/GSE19303,dilated cardiomyopathy,svm,exploratory,1.0,0.80472,0.19528,0.10784,0.28727,1.0,0.49745
+GSE63881/GSE73463,Kawasaki disease,logistic,exploratory,0.97432,0.96976,0.00456,0.00219,0.00773,1.0,0.50139
+GSE63881/GSE73463,Kawasaki disease,svm,exploratory,0.97506,0.96272,0.01234,0.00702,0.01863,0.99858,0.50155

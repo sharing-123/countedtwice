@@ -1,0 +1,204 @@
+series,samples,platform,title
+GSE337213,14,GPL16699,Developmental Patterning and Vessel-Wall Remodeling at the Neural Crest–Ductus–Aortic Isthmus Interface in Infantile Coarctation of the Aorta
+GSE284683,9,GPL23126,Transcriptional profiling of calcifying human primary coronary artery smooth muscle cells
+GSE285779,10,GPL16686,"Aortic valve calcification is induced by the loss of ALDH1A1 and can be prevented by agonists of retinoic acid receptor alpha: preclinical evidence for drug repositioning, 2"
+GSE285688,15,GPL16686,Aortic valve calcification is induced by the loss of ALDH1A1 and can be prevented by agonists of retinoic acid receptor alpha: preclinical evidence for drug repositioning
+GSE294723,6,GPL23126,Expression data from macrophages sorted from Human Aortic Smooth Muscle Cells treated by PM2.5
+GSE200572,10,GPL23126,Expression data from plasma of early-onset acute myocardial infarction patients and health control
+GSE250522,12,GPL23126,Genetic regulation and targeted reversal of lysosomal dysfunction and inflammatory sterol metabolism in pulmonary arterial hypertension
+GSE235307,119,GPL16699,Gene expression and atrial fibrillation prediction
+GSE262084,8,GPL23159,Transcriptomic profiles of human aortic endothelial cell (HAOEC) which exposed to M(con) or M(Hb) macrophage supernatant
+GSE226781,6,GPL13667,Stanniocalcin-1 mediates aortic valve calcification via promoting osteochondrogenic differentiation from valve interstitial cells
+GSE179789,24,GPL570,Expression data of 8 healthy people and 8 patients with coronary heart disease before and after 8 weeks treatment with Danlou tablets
+GSE232911,246,GPL17586,Tunica-Specific Transcriptome of Abdominal Aortic Aneurysm
+GSE222215,7,GPL21185,Expression of neutrophilic genes in patients diagnosed with Kawasaki disease and healthy controls
+GSE222453,8,GPL23159,Transcriptomic profiles of human aortic smooth muscle cell (HASMC) which exposed to M(con) or M(Hb) macrophage supernatant with osteogenic conponents supplementation
+GSE221290,9,GPL23159,SNP rs9277336 Controls the ACTN4-HLA-DPA1 Axis and Pulmonary Endothelial Pathophenotypes in Pulmonary Arterial Hypertension
+GSE216686,12,GPL16686,Overexpression of Transcription Factor GATA6 in Human Coronary Artery Smooth Muscle Cells in vitro
+GSE138678,20,GPL21827,Distinct Circulating Expression Profiles of Long Non-coding RNAs in Heart Failure Patients with Ischemic and Non- ischemic Dilated Cardiomyopathy
+GSE211722,6,GPL23126,Transcriptional profiling of osteogenic medium calcified human primary coronary artery smooth muscle cells.
+GSE211720,6,GPL23126,Transcriptional profiling of calcium-phosphate calcified human primary coronary artery smooth muscle cells.
+GSE205071,24,GPL10558,Gene expression in human abdominal aortic aneurysm wall biopsie with high or low wall stress
+GSE201846,12,GPL570,Expression profiling of human aortic endothelial cells vs human dermal endothelial cells
+GSE156835,6,GPL17586,MiR-181b Targets Semaphorin 3a to Mediate TGF-β-induced Endothelial to Mesenchymal Transition: Implication in Atrial Fibrillation
+GSE135166,20,GPL16686,Excitation transcription coupling during acute stretch and tachycardia in non-failing human myocardium
+GSE190635,8,GPL570,Expression data from aortic dissection patients and the healthy controls
+GSE189923,6,GPL21827,LncRNA expression profile and target gene prediction of calcification in human aortic smooth muscle cells induced by DPP4
+GSE129247,16,GPL17077,Down-regulation of atherosclerosis signaling in patients treated with on-line haemodiafiltration may contribute to lower cardiovascular risk in hemodialysis
+GSE175739,14,GPL16686,Blood gene differential expression of heart failure patients with systemic iron deficiency: pathways and impact on clinical outcomes
+GSE120895,55,GPL570,Correlation of clinical parameters of heart failure with myocardial gene expression in dilated cardiomyopathy
+GSE183997,6,GPL21827,Expression profile alteration of lncRNA and their target genes in patients with aortic dissection
+GSE154436,6,GPL23126,Fibrotic Remodelling of Epicardial Adipose Tissue in Patients with Atrial Fibrillation: Comparative Analyses of Histological Findings and Computed Tomographic Imaging
+GSE175735,6,GPL6244,The effect of homocysteine on Human Aortic Endothelial Cells [RNA]
+GSE111782,18,GPL571,Expression data for post-bifurcation internal carotid atheroma
+GSE156357,38,GPL570,Supplementation with Probiotic Lactobacillus plantarum 299v  in Men With Stable Coronary Artery Disease Suppresses Systemic Inflammation
+GSE138991,20,GPL15207,Caveolin1 Deficiency: A Type I Endothelial Interferonopathy Associated with Pulmonary Arterial Hypertension
+GSE165470,10,GPL23126,Expression data in Abdominal Aortic Aneurysms
+GSE162102,12,GPL21185,Gene expression of autopsy samples from small cell lung cancer patients
+GSE142008,16,GPL570,Expression data from eight patients with coronary heart disease before and after Tongmai Yangxin Pills treatment for eight weeks.
+GSE137578,6,GPL21185,Novel mirnas participate in Atherosclerosis through inflammation and apoptosis pathways (HAEC mRNA)
+GSE154851,70,GPL16699,Investigation Of Genes Associated With Atherosclerosis In Patients With Systemic Lupus Erythematosus
+GSE100154,44,GPL6884,A Transcriptome Fingerprinting Assay for Clinical Immune Monitoring (Kawasaki Datasets)
+GSE132651,19,GPL96,Endothelial Gene Expression Associated With Early Coronary Atherosclerosis 
+GSE137247,18,GPL16686,"The antiretroviral drugs, dolutegravir, maraviroc and ritonavir-boosted atazanavir, affect inflammation and insulin sensitivity in human coronary endothelial cells through different pathways"
+GSE109048,57,GPL17586,Platelet gene expression profiling of acute myocardial infarction
+GSE141512,12,GPL17586,Expression data for patients with myocardial infarction (MI) vs healthy patients
+GSE123342,192,GPL17586,Peripheral blood whole transcriptome in patients with acute myocardial infarction and at follow-up
+GSE131793,20,GPL6244,Meta-analysis of Blood Genome-Wide Expression Profiling Studies in Pulmonary Arterial Hypertension
+GSE125771,40,GPL17586,RNA expression data from calcified human carotid atherosclerotic plaques
+GSE97210,6,GPL16956,LncRNA/mRNA expression profiling for human normal arterial intimae and advanced atherosclerotic plaques
+GSE77616,12,GPL10558,Whole-transcriptome gene expression profiling in TRPC1-silenced human primary aortic smooth muscle cells.
+GSE119717,119,GPL10558,Genome-wide expression profiling of the perivascular adipose tissue in abdominal aortic aneurysm
+GSE117261,83,GPL6244,Systems Analysis of the Human Pulmonary Arterial Hypertension Lung Transcriptome
+GSE119515,18,GPL4133,Single cell RNA sequencing reveals a cardioprotective role for resident macrophages following myocardial infarction (microarray)
+GSE109351,9,GPL17586,"Exon Level Expression Profiling in Kawasaki disease (KD): gene expression profile in healthy control subjects, acute-phase KD subjects and convalescent-phase KD subjects"
+GSE120774,36,GPL6244,Expression Data from epicardial  (EAT) and subcutaneous adipose tissue (SAT) in patients with coronary artery disease
+GSE73463,233,GPL10558,Diagnosis of Kawasaki Disease in children using host RNA expression [Validation_HT12V4_Dataset]
+GSE73462,147,GPL6947,Diagnosis of Kawasaki Disease in children using host RNA expression [Validation_HT12V3_Dataset]
+GSE73461,459,GPL10558,Diagnosis of Kawasaki Disease in children using host RNA expression [Discovery_Dataset]
+GSE113439,26,GPL6244,Gene expression profiling of pulmonary arterial hypertension
+GSE31821,6,GPL570,Gene expression and miRNA profiles in atrial fibrillation. Role of miR-21.
+GSE111843,15,GPL6244,"The large non-coding RNA ANRIL, which is associated with atherosclerosis, periodontitis and several forms of cancer, regulates ADIPOR1, VAMP3 and C11ORF10 (lncRNA ANRIL exon 13)"
+GSE110008,16,GPL571,Rheumatoid arthritis: aortic biopsies
+GSE102249,240,GPL10558,Microarray-based gene expression on human aortic valves
+GSE100927,104,GPL17077,Atherosclerotic and control peripheral artery gene expression
+GSE98278,48,GPL10558,A molecular fingerprint for terminal abdominal aortic aneurysm progression
+GSE84012,10,GPL17077,Implication of VSMC heterogeneity among arterial beds in vascular calcification
+GSE109339,8,GPL16699,Prospective isolation of ISL1+ cardiac progenitors from human ESCs for myocardial infarction therapy
+GSE24519,38,GPL2895,Gene expression profiling of patients affected by first acute myocardial infarction (FAMI)
+GSE100865,35,GPL16686,Differential ability of pandemic and seasonal H1N1 influenza 1 A virus to alter function of human neutrophils
+GSE90074,143,GPL6480,Gene expression data from Phase 2 of the SAMARA study (Supporting a Multi-disciplinary Approach to Researching Atherosclerosis)
+GSE104498,18,GPL6884,Genome-wide analysis of genes induced by thrombin at 2 hour and 8 hour in human aortic smooth muscle cells
+GSE73577,38,GPL4133,Gene expression profiles in nineteen Kawasaki Disease (KD) patients before and after intravenous immunoglobulin (IVIG) treatment
+GSE86569,22,GPL17586,Different expression of inflammation-related proteins in human heart failure
+GSE75092,9,GPL16956,The long noncoding RNA expression profiles of paroxysmal atrial fibrillation identified by microarray analysis
+GSE83675,16,GPL17077,Development of gene expression signatures of ascending aorta of the patients with bicuspid aortic valve compared to tricuspid aortic valve.
+GSE83500,37,GPL13667,Expression data from aortic wall between myocardial infarction (MI) and non-MI group
+GSE98583,18,GPL571,Global gene expression studies for coronary artery disease and its severity in North Indian population
+GSE97320,6,GPL570,Differential gene expression profiles in peripheral blood in Northeast Chinese Han people with acute myocardial infarction
+GSE19303,81,GPL570,Changes of myocardial gene expression and protein composition in patients with dilated cardiomyopathy after immunoadsorption with subsequent immunoglobulin substitution  
+GSE88803,10,GPL6244,Differential gene expression in human valve interstitial cells of normal aortic valves and calcified aortic valves
+GSE83453,27,GPL10558,"Gene expression profile of calcified bicuspid, tricuspid and normal human aortic valves"
+GSE79962,51,GPL6244,Widespread downregulation of cardiac mitochondrial and sarcomeric genes in patients with sepsis
+GSE75173,20,GPL15034,Changes in Gene Expression Profiles in Patients with Pulmonary Arterial Hypertension Associated with Scleroderma Treated with Tadalafil
+GSE65392,6,GPL10558,Circular non-coding RNA ANRIL modulates ribosomal RNA maturation and atherosclerosis in humans.
+GSE81338,30,GPL10558,Methylome analysis reveals alterations in DNA methylation in the regulatory regions of left ventricle development genes in human dilated cardiomyopathy (mRNA)
+GSE79768,26,GPL570,Atrial fibrillation is associated with altered left-to-right atria gene expression ratio: implications for arrhythmogenesis and thrombogenesis
+GSE82290,11,GPL10558,Deleterious assembly of the lamin A/C mutant p.S143P causes ER stress in familial dilated cardiomyopathy
+GSE72807,12,GPL6244,Effects of enhanced external counterpulsation on skeletal muscle gene expression in patients with severe heart failure
+GSE77343,197,GPL11532,Gene expression in chronic heart failure patients
+GSE80067,24,GPL10558,Effects of model chylomicron remants on gene expresssion in human aortic endothelial cells (HAEC)
+GSE68004,162,GPL10558,Whole blood Transcriptional Profiles as a Prognostic and Diagnostic Tool in Complete and Incomplete Kawasaki Disease
+GSE66724,16,GPL570,Hsp70 protects from stroke in atrial fibrillation patients by preventing thrombosis with no increased bleeding risk
+GSE76701,8,GPL570,"Gene expression in ischemic, end-stage failing and non-failing human hearts"
+GSE77287,6,GPL16686,The alterations of gene expression in aortic valve from calcific aortic valve disease patients
+GSE76899,12,GPL17586,Integrated Analysis of Dysregulated lncRNA and mRNA Expression profiles of myocardial sleevesof pulmonary veins in  atrial fibrillation
+GSE26155,96,GPL5175,Advanced Study of Aortic Pathology (ASAP)
+GSE64554,46,GPL6947,GE/miRNA expression profile of Human Epicardial Adipose Tissue (EAT) and Subcutaneous Adipose Tissue (SAT) in Patients with Coronary Artery Disease (CAD) vs. Controls (CTRL) - PART 1 - Genes
+GSE72633,9,GPL10558,Endothelial NOTCH1 is suppressed by circulating lipids and antagonizes inflammation during atherosclerosis
+GSE51472,15,GPL570,Expression data of human aortic valve cusps
+GSE71226,6,GPL570,Expression data from coronary heart disease in Chinese Han people
+GSE57691,68,GPL10558,Differential gene expression in human abdominal aortic aneurysm and atherosclerosis
+GSE60993,33,GPL6884,Assessment and Diagnostic Relevance of Novel Serum Biomarkers for Early Decision of ST-elevation Myocardial Infarction
+GSE59867,436,GPL6244,Gene expression profiling reveals potential prognostic biomarkers associated with the progression of heart failure
+GSE56819,9,GPL6244,Effects of knockdown of ROCK1 and ZIPK on gene expression in cultured human vascular smooth muscle cells
+GSE56886,8,GPL15207,To evaluate the effect of Terminalia arjuna as an adjuvant therapy in subjects with stable coronary artery disease on standard dosage regimens versus placebo
+GSE56885,6,GPL15207,Microarray analysis to identify differential molecular signatures in subjects with stable coronary artery disease on standard dosage regimens versus healthy controls
+GSE67492,6,GPL6244,Expression data from human heart right ventricular wall
+GSE66360,99,GPL570,A Whole Blood Molecular Signature for the Identification of Acute Myocardial Infarction Without Relying Upon Myonecrosis (microarray)
+GSE61128,54,GPL5175,Expression data from aortic smooth muscle cells (AoSMC) and myofibroblasts (FB) isolated respectively from the ascending aortas and the aortic valves of bicuspid (BAV) and tricuspid aortic valve (TAV) patients
+GSE47687,6,GPL6244,Comparison of human aortic valve interstitial cells (AVICs) exposed to cyclic stretch to static samples
+GSE57338,313,GPL11532,RNA-Seq Identifies Novel Myocardial Gene Expression Signatures of Heart Failure [microarray]
+GSE52093,12,GPL10558,Genome-wide analysis of gene expression of ascending aorta from patients with acute Stanford type A aortic dissection
+GSE63881,341,GPL10558,Global gene expression profiling identifies new therapeutic targets in acute Kawasaki disease
+GSE53274,9,GPL570,Expression data from human femoral artery atherosclerotic lesions
+GSE53408,23,GPL6244,Metabolomic heterogeneity of severe pulmonary arterial hypertension
+GSE62646,98,GPL6244,Altered gene expression pattern in peripheral blood mononuclear cells in patients with acute myocardial infarction
+GSE52601,24,GPL10558,Comparative RNA-sequencing analysis of myocardial and circulating small RNAs in human heart failure and their utility as biomarkers [array]
+GSE49925,338,GPL10558,Gene expression profiles associated with acute myocardial infarction and risk of cardiovascular death
+GSE48006,18,GPL10558,Regulation of NF-κB signaling by miR-21-3p and miR-27a-5p in Response to Oxidized Phospholipids in Human Aortic Endothelial Cells
+GSE48498,28,GPL570,Transcriptional regulation by infliximab therapy in kawasaki disease patients with immunoglobulin resistance
+GSE46560,11,GPL15207,Whole blood gene expression profiling for coronary  in-stent restenosis: A Indian pilot case study.
+GSE48060,52,GPL570,Transcriptome from circulating cells suggests dysregulated pathways associated with long-term recurrent events following first-time myocardial infarction.
+GSE53201,25,GPL6244,Expression data from human coronary artery endothelial cells treated with HDL components
+GSE54977,12,GPL6480,Different gene expression profile in acute coronary sindrome (ACS) patients compared to stable angina(SA) patients.
+GSE35142,28,GPL4133,Transcriptional responses to engineered nanoplatforms for drug delivery in primary human aortic endothelial cells.
+GSE42955,29,GPL6244,Expression data from human heart
+GSE41177,38,GPL570,Region-specific gene expression profiles in left atria of patients with valvular atrial fibrillation
+GSE49670,11,GPL15034,"Expression data from laser capture microdissected human atherosclerotic plaque, rich or void of plasmacytoid dendritic cells"
+GSE44167,17,GPL10558,Geometric control of the coronary artery endothelial cell transcriptome following serum starvation
+GSE43349,12,GPL10558,Geometric control of the coronary artery endothelial cell transcriptome following standard growth condition
+GSE47472,22,GPL10558,Differential gene expression in the proximal neck of human abdominal aortic aneurysm
+GSE43292,64,GPL6244,Genome-wide expression study of human carotid atheroma
+GSE29532,55,GPL5175,Exon-array profiling of peripheral blood cells in the first hours of acute coronary syndrome patients
+GSE45169,6,GPL6244,Expression data of human coronary artery perivascular adipocytes and subcutaneous adipocytes
+GSE41571,11,GPL570,Genome-wide expression profiling of laser micro-dissected macrophages from ruptured and stable atherosclerotic human plaques
+GSE17800,48,GPL570,Myocardial gene expression profiles and cardiodepressant autoantibodies predict response of patients with dilated cardiomyopathy to immunoadsorption therapy
+GSE34822,32,GPL6480,Transcriptome Analysis in Patients with Progressive Coronary Artery Disease
+GSE29396,44,GPL5175,Remote ischemic preconditioning in on-pump coronary artery bypass graft surgery
+GSE37631,12,GPL6244,Human Pluripotent Cell Derived Endothelial Cell Characterization
+GSE40231,278,GPL570,The Stockholm Atherosclerosis Gene Expression (STAGE) study: Global Gene Expression data from coronary and carotid artery disease patients
+GSE22253,108,GPL6244,Gene expression and genotype in normal heart
+GSE38528,27,GPL5175,A Validated Gene Signature from Peripheral Blood Mononuclear Cells in Pulmonary Hypertension Associated with Sickle Cell Disease
+GSE33463,140,GPL6947,Erythroid-Specific Transcriptional Changes in PBMCs from Pulmonary Hypertension Patients
+GSE37356,72,GPL10558,Inflammatory Expression Profiles in Monocyte to Macrophage Differentiation amongst Patients with Systemic Lupus Erythematosus and Healthy Controls with and without an Atherosclerosis Phenotype
+GSE26887,24,GPL6244,Transcriptome analysis of diabetic and non diabetic patients affected by post-ischemic heart failure
+GSE35108,17,GPL6244,Expression data from patient iPSC and iPSC-derived cardiomyocytes
+GSE19339,8,GPL570,Differential gene expression in thrombus-derived white blood cells of patients with acute coronary syndrome
+GSE18593,8,GPL571,Expression data on APM effect in vitro
+GSE29819,38,GPL570,Myocardial transcriptome analysis of human arrhythmogenic right ventricular cardiomyopathy (ARVC)
+GSE24702,290,GPL10687,Gene expression profiling of human atherosclerotic plaque: 290 peripheral plaques
+GSE24495,113,GPL10687,Gene expression profiling of human atherosclerotic plaque: Carotid plaque
+GSE23304,109,GPL4372,Gene expression profiling of human atherosclerotic plaque: 101 peripheral plaques
+GSE23303,9,GPL4372,Gene expression profiling of human atherosclerotic plaque: Laser capture microscopy of smooth muscle cells and macrophages
+GSE23766,16,GPL6480,Transcriptional Profiling of Human Liver Identifies Sex-Biased Genes Associated with Polygenic Dyslipidemia and Coronary Artery Disease
+GSE30169,629,GPL3921,Expression of human aortic endothelial cells treated with or without oxidized phospholipids (II)
+GSE26326,12,GPL2895,Gene expression signatures differ with extent of atherosclerosis in monkey iliac artery
+GSE24988,116,GPL6244,Gene expression profiles based on Pulmonary Artery Pressures in Pulmonary Fibrosis
+GSE24425,18,GPL6884,"The transcriptome of human epicardial, mediastinal and subcutaneous adipose tissues in men with coronary artery disease"
+GSE29111,52,GPL570,Characterisation of Myocardial Infarction and Unstable Angina with mRNA Profiles from Whole Blood of individual patients
+GSE28829,29,GPL570,Gene Expression in early and advanced atherosclerotic plaque from human carotid
+GSE20681,198,GPL4133,Whole Blood Cell Gene Expression Profiling in Patients with Coronary Artery Disease from the PREDICT Trial
+GSE20680,195,GPL4133,Whole Blood Cell Gene Expression Profiling in Patients with Coronary Artery Disease from the Cathgen Registry
+GSE18608,24,GPL570,Transcriptional Profiling of CD133+ Cells in Coronary Artery Disease and Effects of Exercise on Gene Expression
+GSE22356,38,GPL570,Altered immune phenotype in peripheral blood cells of patients with scleroderma-associated pulmonary hypertension
+GSE17676,19,GPL6480,Differential Effects of TiO2 Nanotubes on Vascular Cells
+GSE12486,10,GPL570,Changes in cardiac transcription profiles following on-pump coronary artery bypass grafting 
+GSE12485,10,GPL570,Changes in cardiac transcription profiles following off-pump coronary revascularization surgery
+GSE16797,34,GPL570,Clinical score and gene profiling patterns identify Kawasaki disease patients who may benefit from methylprednisolone
+GSE21610,68,GPL570,Gene expression analysis in non-failing and failing myocardium pre and post pulsatile and non-pulsatile VAD support
+GSE20060,385,GPL3921,Expression of human aortic endothelial cells treated with or without oxidized phospholipids
+GSE14975,10,GPL570,Rac1-Induced Connective Tissue Growth Factor regulates Connexin 43 and N-Cadherin Expression in Atrial Fibrillation
+GSE16499,30,GPL5175,Heart Failure Associated Changes in Alternative Splicing of Sarcomere Genes
+GSE18606,48,GPL6480,Transcript abundance patterns in Kawasaki disease patients IVIG-resistance
+GSE13139,54,GPL570,LOX-1-dependent transcriptional regulation after oxidized LDL (OxLDL) treatment of human aortic endothelial cells.
+GSE17556,18,GPL6244,Thrombospondin-1: A Pro-Atherosclerotic Protein Augmented by Hyperglycemia
+GSE12644,20,GPL570,Gene expression profile of normal and calcified stenotic human aortic valves
+GSE13922,20,GPL6255,The effects of Mycophenolate treatment on the transcriptomes of patients with symptomatic carotid artery stenosis
+GSE12261,12,GPL570,Global effects of 2-methoxyestradiol on smooth muscle cell hyperproliferation and vascular remodeling in atherosclerosis
+GSE13985,10,GPL570,Atherosclerotic markers in human blood - a study in patients with familial hypercholesterolemia 
+GSE13290,57,GPL5104,Circulating Cells in Coronary Collateral Artery Growth II
+GSE9820,153,GPL6255,Circulating Mononuclear Cell Transcriptomes in Patients with Atherosclerotic Coronary Artery Disease
+GSE12288,222,GPL96,Gene expression patterns in peripheral blood correlate with the extent of coronary artery disease
+GSE9490,12,GPL2895,The effect of homocysteine on human aortic smooth muscle cells
+GSE12828,6,GPL571,Expression profiles of human carotid plaques
+GSE11917,105,GPL570,Vitamin D sterol effects on coronary ASMC genes
+GSE7547,189,GPL5104,Circulating Cells in Coronary Collateral Artery Growth
+GSE6088,23,GPL570,Imprints of atherosclerosis are present in circulating T cells of patients with Familial Hypercholesterolemia
+GSE6054,23,GPL570,Monocytes of patients with familial hypercholesterolemia show alterations in cholesterol metabolism
+GSE9874,60,GPL96,Expression profiles of human macrophages
+GSE4725,6,GPL96,Hypoxia
+GSE9128,11,GPL96,Expression data from heart failure vs control peripheral blood mononuclear cells.
+GSE5180,25,GPL96,Gene expression in aortic aneurysms associated with tricuspid and bicuspid valves
+GSE7307,677,GPL570,Human body index - transcriptional profiling
+GSE5556,12,GPL570,Treatment of cultured human aortic endothelial cells with oligomeric procyanidins extracts
+GSE4386,40,GPL570,Transcriptomics in cardiac surgery
+GSE5406,210,GPL96,"Human ischemic cardiomyopathy, idiopathic cardiomyopathy, and nonfailing controls"
+GSE3585,12,GPL96,Dilated Cardiomyopathy and Non Failing Biopsies
+GSE4172,12,GPL570,Gene expression profiling of human inflammatory Cardiomyopathy
+GSE3356,9,GPL96,Effects of metoprolol and nebivolol on gene expresion in human coronary smooth muscle cells
+GSE3526,353,GPL570,Comparison of gene expression profiles across the normal human body
+GSE2559,7,GPL8300,Effect of BMP-2 on Pulmonary Artery Smooth Muscle Cells from Patients with Idiopathic Pulmonary Arterial Hypertension
+GSE1869,37,GPL96,Ischemic and Nonischemic CM and NF Hearts
+GSE430,14,GPL96,Effect of left ventricular assist device support on congestive heart failure patients
+GSE420,10,GPL8300,Aortic stiffness

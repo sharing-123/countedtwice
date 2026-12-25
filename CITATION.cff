@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: If you use this software or its results, please cite it as below.
+title: "countedtwice: arrays that appear in two public cardiovascular expression datasets"
+type: software
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+repository-code: https://github.com/sharing-123/countedtwice
+url: https://sharing-123.github.io/countedtwice/
+authors:
+  - family-names: Liastuti
+    given-names: Lies Dina
+    orcid: https://orcid.org/0000-0002-0489-3665
+  - family-names: Rafi
+    given-names: Muhammad Allam
+    orcid: https://orcid.org/0009-0000-3771-4486
+  - family-names: Suwana
+    given-names: Averina Geffanie
+    orcid: https://orcid.org/0000-0002-8514-7196

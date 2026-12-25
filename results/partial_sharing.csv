@@ -1,0 +1,11 @@
+model,share,auc_true_labels,auc_random_labels
+logistic,0.0,0.857,0.497
+logistic,0.25,0.925,0.685
+logistic,0.5,0.957,0.837
+logistic,0.75,0.978,0.937
+logistic,1.0,0.986,1.0
+svm,0.0,0.756,0.498
+svm,0.25,0.871,0.717
+svm,0.5,0.925,0.87
+svm,0.75,0.966,0.965
+svm,1.0,0.981,1.0
