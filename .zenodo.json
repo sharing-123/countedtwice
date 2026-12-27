@@ -1,0 +1,30 @@
+{
+  "title": "countedtwice: arrays that appear in two public cardiovascular expression datasets",
+  "upload_type": "software",
+  "description": "<p>A Python package that finds expression arrays deposited under two datasets, with the code and derived results of a screen of 203 cardiovascular datasets in the Gene Expression Omnibus (12,223 samples, 786 shared arrays in six pairs) and of the effect of sharing on apparent external validation.</p>",
+  "creators": [
+    {
+      "name": "Liastuti, Lies Dina",
+      "orcid": "0000-0002-0489-3665"
+    },
+    {
+      "name": "Rafi, Muhammad Allam",
+      "orcid": "0009-0000-3771-4486"
+    },
+    {
+      "name": "Suwana, Averina Geffanie",
+      "orcid": "0000-0002-8514-7196"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "gene expression",
+    "microarray",
+    "GEO",
+    "duplicate samples",
+    "data leakage",
+    "external validation",
+    "cardiology"
+  ]
+}

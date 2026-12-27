@@ -164,7 +164,7 @@ A high correlation alone says little, because two blood samples from strangers c
 
 It finds an array that was deposited twice. It does not reliably find the same person measured again on a second array, the same RNA on another platform, or the same patients in a sequencing study. An empty result is good news and no proof that two cohorts are independent.
 
-We defined the six pairs with this very score, so we cannot tell you how many shared arrays it misses. The main effect was measured in a single pair with 39 shared test samples. The protocol was hashed and time-stamped before the external data were downloaded but was not registered, and [every later change](study/protocol.md#changes) is listed.
+We defined the six pairs with this very score, so we cannot tell you how many shared arrays it misses. The main effect was measured in a single pair with 39 shared test samples. The protocol was hashed and time-stamped before the external data were downloaded but was not registered at that time, and [every later change](study/protocol.md#changes) is listed.
 
 Reusing samples is ordinary and often the sensible thing to do. The later Kawasaki article says openly that earlier patients were included. Nothing here suggests that anybody did wrong, only that a reader of GEO could miss it.
 

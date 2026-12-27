@@ -3,7 +3,7 @@ message: If you use this software or its results, please cite it as below.
 title: "countedtwice: arrays that appear in two public cardiovascular expression datasets"
 type: software
 version: 0.1.0
-date-released: 2026-12-25
+date-released: 2026-12-27
 license: MIT
 repository-code: https://github.com/sharing-123/countedtwice
 url: https://sharing-123.github.io/countedtwice/
