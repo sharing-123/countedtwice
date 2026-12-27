@@ -7,6 +7,8 @@
 <p align="center">
   <a href="https://colab.research.google.com/github/sharing-123/countedtwice/blob/main/countedtwice.ipynb"><img src="https://img.shields.io/badge/Open_in-Colab-e3bd72?style=for-the-badge&labelColor=081230&logo=googlecolab&logoColor=e3bd72" alt="Open the notebook in Colab"></a>
   <a href="https://sharing-123.github.io/countedtwice/"><img src="https://img.shields.io/badge/Live-3D_page-e3bd72?style=for-the-badge&labelColor=081230&logo=threedotjs&logoColor=e3bd72" alt="Open the 3D page"></a>
+  <a href="https://pypi.org/project/countedtwice/"><img src="https://img.shields.io/badge/PyPI-0.1.0-e3bd72?style=for-the-badge&labelColor=081230&logo=pypi&logoColor=e3bd72" alt="countedtwice 0.1.0 on PyPI"></a>
+  <a href="https://doi.org/10.5281/zenodo.25681434"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25681434-2348b8?style=for-the-badge&labelColor=081230" alt="DOI 10.5281/zenodo.25681434"></a>
   <a href="results/datasets.csv"><img src="https://img.shields.io/badge/Datasets_screened-203-e3bd72?style=for-the-badge&labelColor=081230" alt="203 datasets screened"></a>
   <a href="results/shared_pairs.csv"><img src="https://img.shields.io/badge/Arrays_counted_twice-786-b3123a?style=for-the-badge&labelColor=081230" alt="786 arrays counted twice"></a>
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/Python-3.11_to_3.14-2348b8?style=for-the-badge&labelColor=081230&logo=python&logoColor=e3bd72" alt="Python 3.11 to 3.14"></a>
@@ -36,7 +38,7 @@ The [notebook](https://colab.research.google.com/github/sharing-123/countedtwice
 ### 1. Install
 
 ```bash
-pip install git+https://github.com/sharing-123/countedtwice
+pip install countedtwice
 ```
 
 ### 2. Compare two datasets
