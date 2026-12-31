@@ -250,7 +250,7 @@ book.metadata = {
 if __name__ == "__main__":
     os.environ["PATH"] = str(Path(sys.executable).parent) + os.pathsep + os.environ["PATH"]
     local = (ROOT / "examples").as_posix() + "/"
-    for cell in cells:  # run against this checkout, not against what is on GitHub
+    for cell in cells:
         cell.source = cell.source.replace(RAW + "examples/", local) if cell.cell_type == "code" else cell.source
     install = next(c for c in cells if c.source == INSTALL)
     install.source = "pass"

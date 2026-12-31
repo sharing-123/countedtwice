@@ -126,4 +126,4 @@ def test_published_tables_agree_with_each_other():
     splits = pd.read_csv(ROOT / "results/splits_infarction.csv")
     for model in ("logistic", "svm"):
         gap = (splits[f"true_{model}_seen"] - splits[f"true_{model}_unseen"]).mean()
-        assert gap == pytest.approx(effect.difference[model], abs=0.005)  # the paper quotes a second set of 500 splits
+        assert gap == pytest.approx(effect.difference[model], abs=0.005)

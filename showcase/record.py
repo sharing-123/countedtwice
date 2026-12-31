@@ -35,7 +35,7 @@ def open_page(browser, width, height):
     page = browser.new_page(viewport={"width": width, "height": height})
     page.on("pageerror", lambda e: print("page error:", e, flush=True))
     page.on("console", lambda m: m.type == "error" and print("console:", m.text[:300], flush=True))
-    for _ in range(4):  # three.js and the fonts come from a CDN
+    for _ in range(4):
         try:
             page.goto(f"http://127.0.0.1:{PORT}/?capture")
             page.wait_for_function("window.ready", timeout=30_000)
@@ -54,7 +54,7 @@ def film(page, name, script, seconds, quality=74, width=None):
     """`script` contains %s, the position in the loop from 0 to 1."""
     count = round(seconds * FPS)
     frames = [grab(page, script % (i / count)) for i in range(count)]
-    if width:  # PyPI refuses to show a picture above 5 MB
+    if width:
         frames = [f.resize((width, width * f.height // f.width), Image.LANCZOS) for f in frames]
     path = ASSETS / f"{name}.webp"
     frames[0].save(path, save_all=True, append_images=frames[1:], duration=round(1000 / FPS), loop=0, quality=quality, method=4)
@@ -128,7 +128,7 @@ if __name__ == "__main__":
             "noise",
             "dose",
         ]
-        with ThreadPoolExecutor(3) as pool:  # three browsers at a time
+        with ThreadPoolExecutor(3) as pool:
             codes = list(pool.map(lambda n: subprocess.call([sys.executable, __file__, n]), names))
         if any(codes):
             sys.exit("a recording failed")
